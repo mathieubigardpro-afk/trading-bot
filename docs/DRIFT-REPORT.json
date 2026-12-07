@@ -1,26 +1,24 @@
 {
   "data_refresh_status": "OK",
-  "generated_at": "2026-11-30T03:16:53.915818+00:00",
+  "generated_at": "2026-12-07T03:12:07.190397+00:00",
   "recalibration": {
-    "best_oos_sharpe": 0.5991803961481879,
-    "best_value": 200,
-    "changed": false,
-    "current_oos_sharpe": 0.5991803961481879,
-    "current_value": 200,
-    "modal_value": 175,
-    "param_name": "regime_sma_days",
-    "reason": "la valeur actuellement en production reste optimale sur la grille — aucun changement",
-    "relative_improvement": null,
-    "status": "OK",
-    "strategy_id": "quasi_passif_crypto",
-    "votes": {
-      "150": 4,
-      "175": 5,
-      "200": 1,
-      "225": 2,
-      "250": 4
+    "missing_symbols": [
+      "AVAX",
+      "BTC",
+      "DOGE",
+      "ETH",
+      "LINK",
+      "SOL"
+    ],
+    "missing_symbols_reasons": {
+      "AVAX": "historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)",
+      "BTC": "historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)",
+      "DOGE": "historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)",
+      "ETH": "historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)",
+      "LINK": "historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)",
+      "SOL": "historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)"
     },
-    "windows": 16
+    "status": "DONNEES_INSUFFISANTES"
   },
   "rows": [
     {

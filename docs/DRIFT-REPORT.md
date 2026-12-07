@@ -1,6 +1,6 @@
 # DRIFT-REPORT.md — Moniteur de dérive (backtest vs vécu)
 
-*Généré automatiquement par `tools/weekly_maintenance.py` le 2026-11-30T03:16:53.915818+00:00. Ce document NE PREND AUCUNE DÉCISION — il signale. Les décisions de promotion, rétrogradation ou mort appartiennent exclusivement à une session de recherche hebdomadaire humaine, suivant `docs/PROMOTION-RULES.md`.*
+*Généré automatiquement par `tools/weekly_maintenance.py` le 2026-12-07T03:12:07.190397+00:00. Ce document NE PREND AUCUNE DÉCISION — il signale. Les décisions de promotion, rétrogradation ou mort appartiennent exclusivement à une session de recherche hebdomadaire humaine, suivant `docs/PROMOTION-RULES.md`.*
 
 ## 1. Moniteur de dérive par stratégie
 
@@ -43,10 +43,5 @@ Rafraîchissement des données de marché (`tools/fetch_data.py --only crypto`) 
 
 Grille pré-enregistrée (`docs/RECALIBRATION-SPEC.md`) : `REGIME_SMA_DAYS ∈ [150, 175, 200, 225, 250]` (seuil de changement : amélioration OOS relative > 10%).
 
-- Fenêtres walk-forward (9m IS / 3m OOS) : **16**
-- Valeur en production : `REGIME_SMA_DAYS = 200` (Sharpe OOS concaténé : 0.599)
-- Meilleure valeur de la grille : `REGIME_SMA_DAYS = 200` (Sharpe OOS concaténé : 0.599)
-- Valeur la plus souvent sélectionnée en IS (informatif) : `175`
-- Amélioration relative : n/d
-- **Décision : aucun changement**
-  - la valeur actuellement en production reste optimale sur la grille — aucun changement
+_Recalibrage SAUTÉ : données insuffisantes ou indisponibles ce cycle (['AVAX', 'BTC', 'DOGE', 'ETH', 'LINK', 'SOL'])._
+_Raison d'exclusion par symbole (`tools/fetch_data.py`) : AVAX : historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert); BTC : historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert); DOGE : historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert); ETH : historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert); LINK : historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert); SOL : historique incomplet sur la fenêtre de complétude requise [2023-07 .. 2026-11] : 1 mois manquant(s) (2026-11) — exclu (complément API en queue tenté : 0 bougies, mois 2026-11 non couvert)._
