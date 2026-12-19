@@ -1,0 +1,147 @@
+{
+  "anomalies": [
+    {
+      "date": "2000-09-29",
+      "detail": "rendement close-to-close -51.9% (0.7995 -> 0.3848, veille 2000-09-28)",
+      "symbol": "AAPL",
+      "type": "return_spike",
+      "valeur": -0.5186919162684698
+    },
+    {
+      "date": "2008-09-15",
+      "detail": "rendement close-to-close -60.8% (148.6942 -> 58.3018, veille 2008-09-12)",
+      "symbol": "AIG",
+      "type": "return_spike",
+      "valeur": -0.6079077286283657
+    },
+    {
+      "date": "2008-09-17",
+      "detail": "rendement close-to-close -45.3% (45.9311 -> 25.1090, veille 2008-09-16)",
+      "symbol": "AIG",
+      "type": "return_spike",
+      "valeur": -0.45333312348693616
+    },
+    {
+      "date": "2008-09-19",
+      "detail": "rendement close-to-close +43.1% (32.9479 -> 47.1559, veille 2008-09-18)",
+      "symbol": "AIG",
+      "type": "return_spike",
+      "valeur": 0.431226621182222
+    },
+    {
+      "date": "2009-03-16",
+      "detail": "rendement close-to-close +66.0% (6.1241 -> 10.1661, veille 2009-03-13)",
+      "symbol": "AIG",
+      "type": "return_spike",
+      "valeur": 0.6600002367001016
+    },
+    {
+      "date": "2009-03-18",
+      "detail": "rendement close-to-close +43.8% (11.7584 -> 16.9026, veille 2009-03-17)",
+      "symbol": "AIG",
+      "type": "return_spike",
+      "valeur": 0.4375004460835808
+    },
+    {
+      "date": "2009-08-05",
+      "detail": "rendement close-to-close +62.7% (8.2798 -> 13.4731, veille 2009-08-04)",
+      "symbol": "AIG",
+      "type": "return_spike",
+      "valeur": 0.6272191202901068
+    },
+    {
+      "date": "2016-04-22",
+      "detail": "rendement close-to-close +52.3% (2.6200 -> 3.9900, veille 2016-04-21)",
+      "symbol": "AMD",
+      "type": "return_spike",
+      "valeur": 0.5229008335186689
+    },
+    {
+      "date": "2000-09-27",
+      "detail": "rendement close-to-close -42.3% (4.3580 -> 2.5133, veille 2000-09-26)",
+      "symbol": "BKNG",
+      "type": "return_spike",
+      "valeur": -0.42330263930427353
+    },
+    {
+      "date": "2008-11-24",
+      "detail": "rendement close-to-close +57.8% (27.3417 -> 43.1520, veille 2008-11-21)",
+      "symbol": "C",
+      "type": "return_spike",
+      "valeur": 0.5782490513546819
+    },
+    {
+      "date": "2016-07-05",
+      "detail": "rendement close-to-close +61.2% (41.9354 -> 67.6075, veille 2016-07-01)",
+      "symbol": "DHR",
+      "type": "return_spike",
+      "valeur": 0.6121844407520279
+    },
+    {
+      "date": "1983-04-29",
+      "detail": "rendement close-to-close -41.3% (0.7109 -> 0.4172, veille 1983-04-28)",
+      "symbol": "LOW",
+      "type": "return_spike",
+      "valeur": -0.41304383917530335
+    },
+    {
+      "date": "1968-05-21",
+      "detail": "rendement close-to-close -50.7% (0.3493 -> 0.1721, veille 1968-05-20)",
+      "symbol": "MCD",
+      "type": "return_spike",
+      "valeur": -0.5071935743533807
+    },
+    {
+      "date": "1969-06-13",
+      "detail": "rendement close-to-close -50.1% (0.2188 -> 0.1092, veille 1969-06-12)",
+      "symbol": "MCD",
+      "type": "return_spike",
+      "valeur": -0.500959034196791
+    },
+    {
+      "date": "2008-10-13",
+      "detail": "rendement close-to-close +87.0% (6.4805 -> 12.1174, veille 2008-10-10)",
+      "symbol": "MS",
+      "type": "return_spike",
+      "valeur": 0.8698343504410214
+    },
+    {
+      "date": "2004-10-15",
+      "detail": "rendement close-to-close -40.9% (0.2490 -> 0.1471, veille 2004-10-14)",
+      "symbol": "NFLX",
+      "type": "return_spike",
+      "valeur": -0.4090642268179372
+    },
+    {
+      "date": "2013-01-24",
+      "detail": "rendement close-to-close +42.2% (1.4751 -> 2.0980, veille 2013-01-23)",
+      "symbol": "NFLX",
+      "type": "return_spike",
+      "valeur": 0.422235073130034
+    },
+    {
+      "date": "2000-03-07",
+      "detail": "rendement close-to-close +42.4% (0.1113 -> 0.1585, veille 2000-03-06)",
+      "symbol": "NVDA",
+      "type": "return_spike",
+      "valeur": 0.42414793781407534
+    },
+    {
+      "date": "1992-12-23",
+      "detail": "rendement close-to-close +43.9% (0.3784 -> 0.5445, veille 1992-12-22)",
+      "symbol": "ORCL",
+      "type": "return_spike",
+      "valeur": 0.4387112061813543
+    }
+  ],
+  "n_files_scanned": 121,
+  "params": {
+    "data_dir": "/tmp/fetch_data_staging_23kfkiil/data",
+    "max_gap_days": 10,
+    "subdirs": [
+      "equities",
+      "etf"
+    ],
+    "threshold": 0.4
+  }
+}
